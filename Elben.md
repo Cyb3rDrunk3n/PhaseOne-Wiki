@@ -47,5 +47,5 @@ Die Elben haben zwölf eigene Fertigkeiten. Fertigkeitsbücher der Sura wirken b
 ## Stand
 
 - Aussehen: Elben nutzen die Sura-Körper mit eigenen Farben. Rüstungen sind elfenbeinweiß, silbern und gold, das Haar platinblond, die Haut heller.
-- Die Animationen und Lichteffekte der Fertigkeiten stammen noch von den Suras.
+- Die Bewegungen der Fertigkeiten stammen von den Suras. Ihre Lichteffekte sind für Elben umgefärbt: Licht-Elben in Gold und Weiß, Dunkelelben in Violett. Das gilt auch für die Auren von Strahlende Klinge, Heiliger Schild, Schattenmantel und Nachtschleier.
 - Eigene 3D-Modelle (spitze Ohren, eigene Gesichter und Rüstungsformen) gibt es noch nicht.
