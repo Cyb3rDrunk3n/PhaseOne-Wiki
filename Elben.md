@@ -13,28 +13,39 @@ Ab Level 5 wählt man beim Lehrer eine von zwei Lehren:
 
 ## Ausrüstung und Werte
 
-- Elben tragen dieselben Waffen und Rüstungen wie Suras (Einhandschwerter, Sura-Rüstungen und -Helme).
+- Elben können alle Waffen tragen außer Klauen: Einhand- und Zweihandschwerter, Dolche, Bögen, Fächer und Glocken. Jede Waffe hat ihre eigenen Bewegungen.
+- Rüstungen und Helme sind die der Suras.
 - Startwerte: VIT 3, INT 5, STR 5, DEX 3.
 
 ## Fertigkeiten
 
-| Licht-Elb (Lehre 1) | Dunkelelb (Lehre 2) |
+Die Elben haben zwölf eigene Fertigkeiten. Fertigkeitsbücher der Sura wirken bei Elben als Buch der passenden Elben-Fertigkeit.
+
+| Licht-Elb (Lehre 1) | Wirkung |
 |---|---|
-| Lichtstich | Schattenschlag |
-| Sonnenwirbel | Nachtflamme |
-| Lichtklinge | Schattengeist |
-| Blendendes Licht | Schattenmantel |
-| Lichtpanzer | Seelenriss |
-| Reinigendes Licht | Schattenstein |
+| Sonnenhieb | Starker Schlag, der den Gegner betäuben kann |
+| Lichtsprung | Sprung zum Gegner mit Schaden |
+| Strahlende Klinge | Mehr Angriffswert und Angriffstempo |
+| Morgenröte | Heilt die Gruppe und entfernt schlechte Effekte |
+| Heiliger Schild | Mehr Verteidigung, wirft Nahkampfschaden zurück |
+| Lichtsturm | Flächenangriff, der Gegner verlangsamt |
 
-Die Wirkung entspricht den Sura-Fertigkeiten derselben Lehre.
+| Dunkelelb (Lehre 2) | Wirkung |
+|---|---|
+| Schattenpfeil | Magischer Fernangriff |
+| Fluch der Dämmerung | Senkt die Werte des Gegners und entfernt seine guten Effekte |
+| Schattenmantel | Mehr Magieabwehr, heilt bei Treffern |
+| Nachtschleier | Mehr Ausweichen und Laufgeschwindigkeit |
+| Seelenfessel | Vergiftet den Gegner |
+| Mondfinsternis | Starker magischer Flächenangriff |
 
-## Lichtgetauchte Klinge
+## Klingen der Elben
 
-Jedes Schwert in der Hand eines Elben leuchtet, unabhängig von der Verbesserungsstufe.
+- Schwerter erscheinen in der Hand eines Elben als gebogene Klinge (Sichel-, Halbmond-, Mond- oder Vollmondform je nach Stufe). Werte und Name des Gegenstands bleiben gleich.
+- Jedes Schwert eines Elben leuchtet, unabhängig von der Verbesserungsstufe.
 
 ## Stand
 
-- Die Symbole der Fertigkeiten sind vorerst die der Sura.
-- Aussehen: Elben nutzen die Sura-Körper, aber eigene Farben. Rüstungen sind elfenbeinweiß, silbern und gold, das Haar platinblond, die Haut heller.
-- Eigene 3D-Modelle (z. B. spitze Ohren, eigene Rüstungsformen) sind in Arbeit.
+- Aussehen: Elben nutzen die Sura-Körper mit eigenen Farben. Rüstungen sind elfenbeinweiß, silbern und gold, das Haar platinblond, die Haut heller.
+- Die Animationen und Lichteffekte der Fertigkeiten stammen noch von den Suras.
+- Eigene 3D-Modelle (spitze Ohren, eigene Gesichter und Rüstungsformen) gibt es noch nicht.
