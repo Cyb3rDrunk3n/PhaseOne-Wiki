@@ -11,3 +11,5 @@ Das Team startet Events über das Event-Fenster (F8). Laufende Events werden im 
 | Magisches Kupfererz | Monster droppen Magisches Kupfererz |
 | Angel-Event | Angel-Rangliste |
 | Schnee, Feuerwerk, Nacht | Atmosphäre |
+
+Welche Rates gerade gelten und was Metins droppen, steht unter [Droprates](Droprates.md).

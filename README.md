@@ -11,6 +11,7 @@ PhaseOne ist ein Metin2-Server im Oldschool-Stil mit Maximallevel 105.
 - [Truhen und Rezepte](Truhen-und-Rezepte.md)
 - [Metin-Farm](Metin-Farm.md)
 - [Events](Events.md)
+- [Droprates und Metin-Drops](Droprates.md)
 - [Kapitel 1: Affen-Lord](Kapitel-1-Affen-Lord.md)
 - [Elben (Elb und Elbin)](Elben.md)
 
