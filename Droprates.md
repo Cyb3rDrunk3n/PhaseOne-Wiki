@@ -15,6 +15,15 @@ Jeder Metin hat ein Waffen-Los: Mit der angegebenen Chance fällt genau eine Waf
 | Stufe 95–120 | 1 von 60 | Segensschriftrolle 2,5 %, Magischer Stein 1 %, Verzaubern 2 %, Verstärken 1 %, Segenskugel 0,25 %, Schriftrolle des Drachen 0,2 % |
 | Metin-Farm (Jeon-Un, Finsternis, Glut) | 1 von 40 bzw. 60 | siehe [Metin-Farm](Metin-Farm.md) |
 
+### Garantie bei Metins der Stufe 90 bis 99
+
+Jeon-Un, Metin der Finsternis und Metin der Glut droppen bei jedem Kill:
+
+- genau einen Bonus-Gegenstand: Gegenstand verzaubern (Boni 1–5 ändern) 40 %, Gegenstand verstärken (Bonus 1–5 hinzufügen) 30 %, Gegenstand verzaubern(+) (6./7. Bonus ändern) 18 %, Gegenstand verstärken(+) (6./7. Bonus hinzufügen) 12 %
+- mit 1 % eine Perle (Weiße, Blaue oder Blutrote Perle), sonst 5 Muscheln
+
+Die Garantie hängt nicht von den Rates ab. Die Drops aus der Tabelle oben kommen noch dazu.
+
 Dunkeldrachen-, Zodiak- und Kyanit-Waffen kommen nur aus Metins ab Stufe 95 und sind dort zehnmal seltener als die übrigen Waffen.
 
 Bist du mehr als 15 Stufen über dem Stein, sinkt die Dropchance (außer auf der Metin-Farm).
