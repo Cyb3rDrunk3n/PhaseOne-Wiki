@@ -36,4 +36,5 @@ Jedes Schwert in der Hand eines Elben leuchtet, unabhängig von der Verbesserung
 ## Stand
 
 - Die Symbole der Fertigkeiten sind vorerst die der Sura.
-- Die Modelle sind Platzhalter (Sura-Modelle). Eigene 3D-Modelle sind in Arbeit.
+- Aussehen: Elben nutzen die Sura-Körper, aber eigene Farben. Rüstungen sind elfenbeinweiß, silbern und gold, das Haar platinblond, die Haut heller.
+- Eigene 3D-Modelle (z. B. spitze Ohren, eigene Rüstungsformen) sind in Arbeit.
