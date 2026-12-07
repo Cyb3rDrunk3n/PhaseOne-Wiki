@@ -2,7 +2,7 @@
 
 1. Client starten und mit deinem Account einloggen.
 2. Kanal 1 bis 4 wählen. Alle Kanäle haben dieselben Maps.
-3. Charakter erstellen. Krieger, Ninja, Sura und Schamane sind spielbar.
+3. Charakter erstellen. Krieger, Ninja, Sura, Schamane und Elb/Elbin sind spielbar.
 
 ## Inventar
 
