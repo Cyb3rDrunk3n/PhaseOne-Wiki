@@ -46,8 +46,7 @@ Die Elben haben zwölf eigene Fertigkeiten. Fertigkeitsbücher der Sura wirken b
 
 ## Stand
 
-- Aussehen: Elben nutzen die Sura-Körper mit eigenen Farben. Rüstungen sind elfenbeinweiß, silbern und gold, das Haar platinblond, die Haut heller.
-- Elb und Elbin haben eigene Köpfe mit feineren Gesichtern und platinblondem Haar. Die Zöpfe der Elbin halten Silberspangen mit Mondsteinen.
-- In der Grundkleidung tragen beide statt der Dämonenhand einen Silberhandschuh mit Ranken.
+- Aussehen: Elben haben schlanke Körper. Die Elbin nutzt den Körper der Schamanin, der Elb den des Ninja, beide in Elbenfarben: Gewänder in Elfenbein, Silber und Gold, platinblondes Haar, hellere Haut. Die Zöpfe der Elbin halten Silberspangen mit Mondsteinen.
+- Rüstungen werden bei Elben in der Form der Schamanin- bzw. Ninja-Rüstung derselben Stufe gezeigt.
 - Die Bewegungen der Fertigkeiten stammen von den Suras. Ihre Lichteffekte sind für Elben umgefärbt: Licht-Elben schimmern in Gold und Weiß, Dunkelelben in Schwarz und Rot. Das gilt auch für die Auren von Strahlende Klinge, Heiliger Schild, Schattenmantel und Nachtschleier.
 - Eigene 3D-Modelle (spitze Ohren, eigene Gesichter und Rüstungsformen) gibt es noch nicht.
